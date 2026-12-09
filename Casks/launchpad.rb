@@ -4,12 +4,12 @@ cask "launchpad" do
 
   on_macos do
     on_arm do
-      sha256 "ca7d0117c3c44a1a0b7c199664afdc2374e74943b44b44e88cf8a7567f233808"
-      url "https://release.skyfallen.com/launchpad/v#{version}/48231480747-1/launchpad_#{version}_darwin_arm64.tar.gz"
+      sha256 "a7de97b1bcbc28b7e0d772c5b58e786b5988632426ec4cd9b35b5f1c033bc4be"
+      url "https://release.skyfallen.com/launchpad/v#{version}/48231480747-2/launchpad_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "994ee1c4dfd8a1fd5c38ef7e08176e35adf30e73f9187894f5175bfd4731fd5e"
-      url "https://release.skyfallen.com/launchpad/v#{version}/48231480747-1/launchpad_#{version}_darwin_amd64.tar.gz"
+      sha256 "531fecb72bf5a9c3be880e6a71eab25fd675b5c3aeade08d966f719b621083b2"
+      url "https://release.skyfallen.com/launchpad/v#{version}/48231480747-2/launchpad_#{version}_darwin_amd64.tar.gz"
     end
   end
 
